@@ -13,17 +13,16 @@ body {
     min-height: 100vh;
     text-align: center;
     color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
     margin: 0;
     padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .navbar-header img {
-    margin: 0;
+    margin: 0 auto;
     padding: 0;
-    display: block; /* Ensures no extra space around the image */
 }
 
 /* Navbar adjustments */
@@ -32,6 +31,17 @@ body {
     border: none;
     margin: 0;
     padding: 0;
+}
+
+.navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .nav {
+    display: flex;
+    justify-content: center;
 }
 
 .header-title {
@@ -52,22 +62,17 @@ body {
 
 .navbar-nav > li > a:hover, 
 .navbar-nav > li > a:focus, 
-.navbar-nav > li.active > a {
+.navbar-nav > li.current-page > a {
     color: #1e3d59; /* Changed to a blue color */
     background-color: transparent;
 }
 
-.navbar-nav > li.active > a {
+.navbar-nav > li.current-page > a {
     color: #1e3d59 !important; /* Changed to a blue color */
 }
 
-.navbar-header {
-    float: left;
-}
-
-.navbar-collapse {
-    text-align: center;
-    float: none;
+.navbar-nav .hidden {
+    display: none;
 }
 
 .navbar-toggle {
@@ -603,7 +608,7 @@ body {
 }
 
 .event {
-    background-color: #d1e7dd;
+    background-color: #007bff; /* Changed to blue */
     color: white;
 }
 
@@ -783,3 +788,7 @@ body {
     padding: 10px;
 }
 
+.special-event {
+    background-color: #1e3d59; /* Blue background color for special events */
+    color: white;
+}
