@@ -76,12 +76,16 @@
                     <li class="dropdown current-page">
                         <a href="/content/tools.html" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tools <span class="caret"></span></a>
                         <ul class="dropdown-menu">
-                            <li><a href="/content/tools.html#semat">SEMAT</a></li>
-                            <li><a href="/content/tools.html#sempy">SEMPY</a></li>
-                            <li><a href="/content/tools.html#last">LAST</a></li>
-                            <li><a href="/content/tools.html#cdf">CDF</a></li>
-                            <li><a href="/content/tools.html#hycube">HyCUbe</a></li>
-                            <li><a href="/content/tools.html#control-center">Control Center</a></li>
+                            <li><a href="/content/tools.html#gigante">Gigante</a></li>
+                            <li><a href="/content/tools.html#sempy">Sempy</a></li>
+                            <li><a href="/content/tools.html#ecocel">Ecocel</a></li>
+                            <li><a href="/content/tools.html#nanostar">Nanostar</a></li>
+                            <li><a href="/content/tools.html#nanospace">Nanospace</a></li>
+                            <li><a href="/content/tools.html#jsatorb">JSatorb</a></li>
+                            <li><a href="/content/tools.html#luplink">Luplink</a></li>
+                            <li><a href="/content/tools.html#hycube">HyCube</a></li>
+                            <li><a href="/content/tools.html#alice">Alice</a></li>
+                            <li><a href="/content/tools.html#satnogs-station">Satnogs Station</a></li>
                         </ul>
                     </li>
                     <li><a class="btn" href="/forms/signInForm.html">Members Area</a></li>
@@ -96,15 +100,14 @@
 
     <!-- Contenu principal -->
     <div class="content-area">
-        <section id="who-are-we" class="who-are-we">            
+        <section id="gigante" class="gigante">            
             <div class="container page-bgc">
                 <div class="row">
-                    <!-- who are we -->
                     <div class="col-sm-12">
                         <div class="classic-title">
                             <div class="sticker">
-                                <h3 class="inner-sticker" id="semat">SEMAT</h3>
-                                <h3 class="outer-sticker" style="margin-left: 130px;">Sun-Earth-Moon systems in Mathlabs</h3>
+                                <h3 class="inner-sticker">Gigante</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">A comprehensive tool</h3>
                             </div>
                             <div class="incline-div"></div>
                         </div>
@@ -113,9 +116,7 @@
                     <div class="boxed">
                         <br>
                         <p class="p-large"></p>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu, massa scelerisque ac, cursus et, sollicitudin a, orci.
-                        </p>
+                        <p> You can check here our link: <a href="https://gitlab.isae-supaero.fr/saclab/gigantes">Gigante link</a>.</p>
                         <br>
                     </div>
                     <hr>
@@ -133,7 +134,27 @@
                         <br>
                         <p class="p-large"></p>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu, massa scelerisque ac, cursus et, sollicitudin a, orci.
+                            <h3>Introduction</h3><br>
+                            Welcome to SEMpy's user guide. This document is designed to help you navigate through the installation and use of the SEMpy library. Please read it carefully before proceeding with the installation. For any questions, please refer to the provided links in the guide. If you still need assistance, feel free to contact us at <a href="mailto:emmanuel.blazquez@esa.int">emmanuel.blazquez@esa.int</a> or <a href="mailto:thibault.gateau@isae-supaero.fr">thibault.gateau@isae-supaero.fr</a>.<br><br>
+                            This guide aims to assist developers in understanding the SEMpy code, sharing its framework, and development methodology.<br><br>
+                            <h3>Why Use SEMpy?</h3><br>
+                            <b>Open Source</b><br>
+                            SEMpy is an open-source library licensed under AGPLv3, ensuring that it remains free and accessible to the community.<br><br>
+                            <h4>Focus on Non-Keplerian Environments</h4><br>
+                            SEMpy specializes in non-Keplerian space mechanics. For Keplerian orbital mechanics in Python, consider using <a href="https://poliastro.github.io/">Poliastro</a>, which is built upon Astropy and is more oriented towards astronomy. For other programming languages, you might explore GMAT (C++) or Orekit (Java and its Python wrapper). SEMpy is built with Python 3, providing a state-of-the-art library for non-Keplerian mechanics.<br><br>
+                            <h4>Adherence to Standards and Development Framework</h4><br>
+                            SEMpy follows established standards to facilitate teamwork, improve development efficiency, and ensure sustainability. The framework outlined below is designed to streamline the development process for the SEMpy team.<br><br>
+                            <h4>Getting Started</h4><br>
+                            This section will guide you through the initial steps to get SEMpy up and running on your system.<br><br>
+                            <h4>Setting Up the Development Framework</h4><br>
+                            Learn how to configure the development environment for SEMpy, ensuring that all necessary tools and dependencies are correctly set up.<br><br>
+                            <h4>Developing with SEMpy</h4><br>
+                            Guidelines and best practices for contributing to the SEMpy codebase, including coding standards and collaboration tips.<br><br>
+                            <h4>Troubleshooting</h4><br>
+                            Find solutions to common issues that might arise during the installation and use of SEMpy.<br><br>
+                            For more detailed information, visit the <a href="#sempy">SEMpy section</a>.<br><br>
+                            By following this guide, you'll be well-equipped to use and contribute to SEMpy effectively.<br><br>
+                            You can check here our link: <a href="https://gitlab.isae-supaero.fr/sempy/sempy-mirror">SEMpy link</a>.
                         </p>
                         <br>
                     </div>
@@ -141,8 +162,8 @@
                     <div class="col-sm-12">
                         <div class="classic-title">
                             <div class="sticker">
-                                <h3 class="inner-sticker" id="last">LAST</h3>
-                                <h3 class="outer-sticker" style="margin-left: 130px;">Launcher Analysis Sizing Tool</h3>
+                                <h3 class="inner-sticker" id="ecocel">Ecocel</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">Ecological Cells</h3>
                             </div>
                             <div class="incline-div"></div>
                         </div>
@@ -150,17 +171,15 @@
                     <div class="boxed">
                         <br>
                         <p class="p-large"></p>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu, massa scelerisque ac, cursus et, sollicitudin a, orci.
-                        </p>
+                        <p> You can check here our link: <a href="http://harak.ovh:85">Ecocel</a>.</p>
                         <br>
                     </div>
                     <hr>
                     <div class="col-sm-12">
                         <div class="classic-title">
                             <div class="sticker">
-                                <h3 class="inner-sticker" id="cdf">CDF</h3>
-                                <h3 class="outer-sticker" style="margin-left: 130px;">Concurrent Design Facility</h3>
+                                <h3 class="inner-sticker" id="nanostar">Nanostar</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">Nano Star Tracker</h3>
                             </div>
                             <div class="incline-div"></div>
                         </div>
@@ -168,7 +187,55 @@
                     <div class="boxed">
                         <br>
                         <p class="p-large"></p>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis error et placeat aut animi culpa harum ex voluptatibus provident eius incidunt, aperiam corrupti dolorem accusantium a. Voluptates nemo perferendis dolorem.</p>
+                        <p> You can check here our link: <a href="https://gitlab.isae-supaero.fr/nanostar">Nanostar</a>.</p>
+                        <br>
+                    </div>
+                    <hr>
+                    <div class="col-sm-12">
+                        <div class="classic-title">
+                            <div class="sticker">
+                                <h3 class="inner-sticker" id="nanospace">Nanospace</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">Nano Space Systems</h3>
+                            </div>
+                            <div class="incline-div"></div>
+                        </div>
+                    </div>
+                    <div class="boxed">
+                        <br>
+                        <p class="p-large"></p>
+                        <p> You can check here our link: <a href="https://dcas-nanostar.isae.fr/">Nanospace</a>.</p>
+                        <br>
+                    </div>
+                    <hr>
+                    <div class="col-sm-12">
+                        <div class="classic-title">
+                            <div class="sticker">
+                                <h3 class="inner-sticker" id="jsatorb">JSatorb</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">JavaScript Orbital Simulation</h3>
+                            </div>
+                            <div class="incline-div"></div>
+                        </div>
+                    </div>
+                    <div class="boxed">
+                        <br>
+                        <p class="p-large"></p>
+                        <p> You can check here our link: <a href="https://gitlab.isae-supaero.fr/jsatorb-dev/">JSatorb</a>.</p>
+                        <br>
+                    </div>
+                    <hr>
+                    <div class="col-sm-12">
+                        <div class="classic-title">
+                            <div class="sticker">
+                                <h3 class="inner-sticker" id="luplink">Luplink</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">Lunar Uplink Communication</h3>
+                            </div>
+                            <div class="incline-div"></div>
+                        </div>
+                    </div>
+                    <div class="boxed">
+                        <br>
+                        <p class="p-large"></p>
+                        <p> You can check here our link: <a href="https://gitlab.isae-supaero.fr/jsatorb-dev/luplink">Luplink</a>.</p>
                         <br>
                     </div>
                     <hr>
@@ -184,17 +251,15 @@
                     <div class="boxed">
                         <br>
                         <p class="p-large"></p>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu, massa scelerisque ac, cursus et, sollicitudin a, orci.
-                        </p>
+                        <p> You can check here our link: <a href="https://gitlab.isae-supaero.fr/hy7one/hycube-team/demo-hycube/">HyCube</a>.</p>
                         <br>
                     </div>
                     <hr>
                     <div class="col-sm-12">
                         <div class="classic-title">
                             <div class="sticker">
-                                <h3 class="inner-sticker" id="control-center">Center Control</h3>
-                                <h3 class="outer-sticker" style="margin-left: 130px;">A remplir</h3>
+                                <h3 class="inner-sticker" id="alice">Alice</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">Artificial Intelligence Laboratory for Engineering</h3>
                             </div>
                             <div class="incline-div"></div>
                         </div>
@@ -202,9 +267,23 @@
                     <div class="boxed">
                         <br>
                         <p class="p-large"></p>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu, massa scelerisque ac, cursus et, sollicitudin a, orci.
-                        </p>
+                        <p> You can check here our link: <a href="https://gitlab.isae-supaero.fr/alice/nanostar/farmbot">Alice</a>.</p>
+                        <br>
+                    </div>
+                    <hr>
+                    <div class="col-sm-12">
+                        <div class="classic-title">
+                            <div class="sticker">
+                                <h3 class="inner-sticker" id="satnogs-station">Satnogs Station</h3>
+                                <h3 class="outer-sticker" style="margin-left: 130px;">Satellite Ground Station Network</h3>
+                            </div>
+                            <div class="incline-div"></div>
+                        </div>
+                    </div>
+                    <div class="boxed">
+                        <br>
+                        <p class="p-large"></p>
+                        <p> You can check here our link: <a href="https://network.satnogs.org/stations/2031/">Satnogs Station</a>.</p>
                         <br>
                     </div>
                     <hr>

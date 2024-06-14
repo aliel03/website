@@ -18,6 +18,30 @@
     <link rel="stylesheet" href="../../assets/css/ionicons.css">
     <link rel="stylesheet" href="../../assets/css/main.css">
     <link rel="shortcut icon" href="../../assets/images/saclab.png">
+    <style>
+        .event-form-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .event-form-group label {
+            margin-right: 10px;
+            flex: 1;
+        }
+        .event-form-group input, .event-form-group textarea {
+            flex: 3;
+        }
+        .modal-content {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+        .event-buttons {
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
 </head>
 <body class="home">
     <!-- Barre de navigation multilingue et logo -->
@@ -70,12 +94,16 @@
                     <li class="dropdown">
                         <a href="/content/tools.html" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tools <span class="caret"></span></a>
                         <ul class="dropdown-menu">
-                            <li><a href="/content/tools.html#semat">SEMAT</a></li>
-                            <li><a href="/content/tools.html#sempy">SEMPY</a></li>
-                            <li><a href="/content/tools.html#last">LAST</a></li>
-                            <li><a href="/content/tools.html#cdf">CDF</a></li>
-                            <li><a href="/content/tools.html#hycube">HyCUbe</a></li>
-                            <li><a href="/content/tools.html#control-center">Control Center</a></li>
+                            <li><a href="/content/tools.html#gigante">Gigante</a></li>
+                            <li><a href="/content/tools.html#sempy">Sempy</a></li>
+                            <li><a href="/content/tools.html#ecocel">Ecocel</a></li>
+                            <li><a href="/content/tools.html#nanostar">Nanostar</a></li>
+                            <li><a href="/content/tools.html#nanospace">Nanospace</a></li>
+                            <li><a href="/content/tools.html#jsatorb">JSatorb</a></li>
+                            <li><a href="/content/tools.html#luplink">Luplink</a></li>
+                            <li><a href="/content/tools.html#hycube">HyCube</a></li>
+                            <li><a href="/content/tools.html#alice">Alice</a></li>
+                            <li><a href="/content/tools.html#satnogs-station">Satnogs Station</a></li>
                         </ul>
                     </li>
                     <li><a class="btn" href="/forms/signInForm.html">Members Area</a></li>
@@ -160,7 +188,6 @@
                             <button id="nextEventsPage" style="display:none;">Next Page</button>
                         </div>
                     </div>
-                    <button id="showAddEventModal">Add Event</button>
                 </div>
             </div>
         </section>
@@ -182,13 +209,22 @@
             <span class="close">&times;</span>
             <h2>Add Event</h2>
             <form id="addEventForm">
-                <label for="eventDate">Date:</label>
-                <input type="date" id="eventDate" name="date" required><br>
-                <label for="eventTitleInput">Title:</label>
-                <input type="text" id="eventTitleInput" name="title" required><br>
-                <label for="eventDetailsInput">Details:</label>
-                <textarea id="eventDetailsInput" name="details" required></textarea><br>
-                <button type="submit">Add Event</button>
+                <div class="event-form-group">
+                    <label for="eventDate">Date:</label>
+                    <input type="date" id="eventDate" name="date" required>
+                </div>
+                <div class="event-form-group">
+                    <label for="eventTitleInput">Title:</label>
+                    <input type="text" id="eventTitleInput" name="title" required>
+                </div>
+                <div class="event-form-group">
+                    <label for="eventDetailsInput">Details:</label>
+                    <textarea id="eventDetailsInput" name="details" required></textarea>
+                </div>
+                <div class="event-buttons">
+                    <button type="submit">Add Event</button>
+                    <button type="button" id="deleteEventButtonModal">Delete Event</button>
+                </div>
             </form>
         </div>
     </div>
@@ -268,7 +304,6 @@
             const nextEventsPageButton = document.getElementById('nextEventsPage');
             const prevEventsPageButton = document.getElementById('prevEventsPage');
             const deleteEventButton = document.getElementById('deleteEventButton');
-            const showAddEventModalButton = document.getElementById('showAddEventModal');
 
             let today = new Date();
             let currentMonth = today.getMonth();
@@ -470,9 +505,6 @@
 
             document.getElementById('nextMonth').addEventListener('click', showNextMonth);
             document.getElementById('prevMonth').addEventListener('click', showPrevMonth);
-            showAddEventModalButton.addEventListener('click', function() {
-                addEventModal.style.display = 'block';
-            });
         });
     </script>
 </body>
